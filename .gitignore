@@ -1,0 +1,12 @@
+node_modules
+.next
+.fig-extract
+*.tsbuildinfo
+next-env.d.ts
+.env*
+.env.local*
+php/data/admins.json
+cookies*.txt
+*.log
+logs/
+php/data/throttle/

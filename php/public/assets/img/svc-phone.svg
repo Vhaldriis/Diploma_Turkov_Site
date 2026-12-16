@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Телефония и корпоративные порталы">
+  <path d="M38 10a10 10 0 0 1 0 20v8a2 2 0 0 1-2 2H12a2 2 0 0 1-2-2v-8a10 10 0 0 1 20-8z" stroke="currentColor"/>
+  <circle cx="24" cy="20" r="6" stroke="currentColor" fill="none"/>
+  <path d="M24 14v4M20 18h8" stroke="currentColor"/>
+  <path d="M24 30l4 4" stroke="currentColor" stroke-width="2.5"/>
+</svg>

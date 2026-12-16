@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Бэкапы и мониторинг">
+  <circle cx="16" cy="16" r="12" stroke="currentColor" fill="none"/>
+  <path d="M16 8a8 8 0 0 1 8 8M16 8a8 8 0 0 0-8 8" stroke="currentColor" stroke-dasharray="4 4"/>
+  <polyline points="16,12 16,16 20,20" stroke="currentColor" stroke-width="2.5"/>
+  <circle cx="16" cy="16" r="3" fill="currentColor"/>
+</svg>

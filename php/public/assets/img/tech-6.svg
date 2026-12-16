@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Бизнес-системы: Битрикс24, CRM, Честный Знак">
+  <rect x="4" y="4" width="24" height="24" rx="4" stroke="currentColor" fill="none"/>
+  <path d="M10 10h12M10 14h8M10 18h12M10 22h6" stroke="currentColor" stroke-width="1.5"/>
+  <circle cx="24" cy="8" r="4" stroke="currentColor" fill="none"/>
+  <polyline points="22,8 24,10 27,6" stroke="currentColor" stroke-width="2"/>
+</svg>

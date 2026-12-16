@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" role="img" aria-label="Проект регламенты и стандарты IT-процессов">
+  <defs>
+    <linearGradient id="proj5bg" x1="0" y1="0" x2="320" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1821"/>
+      <stop offset="50%" stop-color="#101c26"/>
+      <stop offset="100%" stop-color="#0a141c"/>
+    </linearGradient>
+    <linearGradient id="proj5accent" x1="0" y1="1" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#d4f46c"/>
+      <stop offset="100%" stop-color="#8ecb4a"/>
+    </linearGradient>
+    <radialGradient id="proj5center" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d4f46c" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#d4f46c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#proj5bg)"/>
+  <ellipse cx="160" cy="100" rx="140" ry="100" fill="url(#proj5center)"/>
+  
+  <!-- Document/Standards stack -->
+  <g transform="translate(160, 100)">
+    <!-- Document pages -->
+    <g fill="#1a2a36" stroke="#354753" stroke-width="1">
+      <rect x="-50" y="-55" width="100" height="70" rx="4"/>
+      <rect x="-46" y="-51" width="92" height="62" rx="2" fill="#101c26"/>
+      
+      <rect x="-48" y="-45" width="96" height="55" rx="4" fill="#1a2a36" stroke="#d4f46c" stroke-width="1.5" opacity="0.5"/>
+      <rect x="-44" y="-41" width="88" height="47" rx="2" fill="#101c26"/>
+      
+      <rect x="-46" y="-35" width="92" height="40" rx="4" fill="#1a2a36" stroke="#354753" stroke-width="1" opacity="0.4"/>
+      <rect x="-42" y="-31" width="84" height="32" rx="2" fill="#101c26"/>
+    </g>
+    
+    <!-- Document lines/text simulation -->
+    <g stroke="#d4f46c" stroke-width="1" opacity="0.6">
+      <line x1="-36" y1="-40" x2="20" y2="-40">
+        <animate attributeName="stroke-dashoffset" values="0;-20" dur="2s" repeatCount="indefinite" stroke-dasharray="4 4"/>
+      </line>
+      <line x1="-36" y1="-32" x2="15" y2="-32" opacity="0.5">
+        <animate attributeName="stroke-dashoffset" values="0;-20" dur="2s" repeatCount="indefinite" begin="0.3s" stroke-dasharray="4 4"/>
+      </line>
+      <line x1="-36" y1="-24" x2="25" y2="-24" opacity="0.7">
+        <animate attributeName="stroke-dashoffset" values="0;-20" dur="2s" repeatCount="indefinite" begin="0.6s" stroke-dasharray="4 4"/>
+      </line>
+      <line x1="-36" y1="-16" x2="10" y2="-16" opacity="0.4">
+        <animate attributeName="stroke-dashoffset" values="0;-20" dur="2s" repeatCount="indefinite" begin="0.9s" stroke-dasharray="4 4"/>
+      </line>
+      <line x1="-36" y1="-8" x2="30" y2="-8" opacity="0.6">
+        <animate attributeName="stroke-dashoffset" values="0;-20" dur="2s" repeatCount="indefinite" begin="1.2s" stroke-dasharray="4 4"/>
+      </line>
+      
+      <!-- Second page lines -->
+      <line x1="-34" y1="-35" x2="10" y2="-35" opacity="0.3" stroke="#afbec7">
+        <animate attributeName="stroke-dashoffset" values="0;-20" dur="2.5s" repeatCount="indefinite" stroke-dasharray="4 4"/>
+      </line>
+      <line x1="-34" y1="-27" x2="18" y2="-27" opacity="0.25" stroke="#afbec7">
+        <animate attributeName="stroke-dashoffset" values="0;-20" dur="2.5s" repeatCount="indefinite" begin="0.4s" stroke-dasharray="4 4"/>
+      </line>
+    </g>
+    
+    <!-- Checkmark / approval stamp -->
+    <g transform="translate(30, -50)" fill="none" stroke="#d4f46c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="-8,0 0,8 8,-8">
+        <animate attributeName="stroke-dashoffset" values="30;0" dur="0.8s" repeatCount="indefinite" stroke-dasharray="30"/>
+        <animate attributeName="opacity" values="0;1;0" dur="2s" repeatCount="indefinite"/>
+      </polyline>
+      <circle cx="0" cy="0" r="14" opacity="0.2">
+        <animate attributeName="r" values="14;20;14" dur="2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.2;0.05;0.2" dur="2s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    
+    <!-- Binder rings on left -->
+    <g fill="#354753">
+      <circle cx="-56" cy="-35" r="3"/>
+      <circle cx="-56" cy="0" r="3"/>
+      <circle cx="-56" cy="35" r="3"/>
+    </g>
+  </g>
+  
+  <!-- Flowchart elements around -->
+  <g fill="#1a2a36" stroke="#d4f46c" stroke-width="1.5" opacity="0.5">
+    <!-- Process boxes -->
+    <rect x="40" y="40" width="70" height="30" rx="6">
+      <animate attributeName="opacity" values="0.5;0.8;0.5" dur="3s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="210" y="40" width="70" height="30" rx="6">
+      <animate attributeName="opacity" values="0.5;0.8;0.5" dur="3s" repeatCount="indefinite" begin="0.5s"/>
+    </rect>
+    <rect x="40" y="130" width="70" height="30" rx="6">
+      <animate attributeName="opacity" values="0.5;0.8;0.5" dur="3s" repeatCount="indefinite" begin="1s"/>
+    </rect>
+    <rect x="210" y="130" width="70" height="30" rx="6">
+      <animate attributeName="opacity" values="0.5;0.8;0.5" dur="3s" repeatCount="indefinite" begin="1.5s"/>
+    </rect>
+    
+    <!-- Diamond decisions -->
+    <g transform="translate(75, 100)">
+      <polygon points="0,-20 25,0 0,20 -25,0" fill="none" stroke="#d4f46c" stroke-width="1.5" opacity="0.4">
+        <animate attributeName="opacity" values="0.4;0.7;0.4" dur="2.5s" repeatCount="indefinite"/>
+      </polygon>
+    </g>
+    <g transform="translate(245, 100)">
+      <polygon points="0,-20 25,0 0,20 -25,0" fill="none" stroke="#d4f46c" stroke-width="1.5" opacity="0.4">
+        <animate attributeName="opacity" values="0.4;0.7;0.4" dur="2.5s" repeatCount="indefinite" begin="0.8s"/>
+      </polygon>
+    </g>
+  </g>
+  
+  <!-- Connecting arrows -->
+  <g stroke="#d4f46c" stroke-width="1.5" opacity="0.3" stroke-dasharray="6 4" fill="none">
+    <path d="M110 55 Q 160 55 160 70 Q 160 100 210 100">
+      <animate attributeName="stroke-dashoffset" values="0;-10" dur="2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M110 145 Q 160 145 160 130 Q 160 100 210 100">
+      <animate attributeName="stroke-dashoffset" values="0;-10" dur="2s" repeatCount="indefinite" begin="0.5s"/>
+    </path>
+  </g>
+  
+  <!-- ISO/Standard badge -->
+  <g transform="translate(280, 30)">
+    <rect x="-30" y="-12" width="60" height="24" rx="4" fill="#101c26" stroke="#d4f46c" stroke-width="1.5"/>
+    <text x="0" y="3" text-anchor="middle" font-family="system-ui" font-size="10" fill="#d4f46c" font-weight="600">ISO 27001</text>
+  </g>
+</svg>

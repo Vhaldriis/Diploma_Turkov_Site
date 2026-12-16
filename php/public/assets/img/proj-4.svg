@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" role="img" aria-label="Проект отказоустойчивый почтовый кластер">
+  <defs>
+    <linearGradient id="proj4bg" x1="0" y1="0" x2="320" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#101c26"/>
+      <stop offset="50%" stop-color="#0d1821"/>
+      <stop offset="100%" stop-color="#142836"/>
+    </linearGradient>
+    <linearGradient id="proj4accent" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#d4f46c"/>
+      <stop offset="100%" stop-color="#8ecb4a"/>
+    </linearGradient>
+    <radialGradient id="proj4glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d4f46c" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#d4f46c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="proj4glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d4f46c" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#d4f46c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#proj4bg)"/>
+  
+  <!-- Two server nodes (cluster) -->
+  <g transform="translate(90, 100)">
+    <ellipse cx="0" cy="0" rx="55" ry="40" fill="url(#proj4glow1)"/>
+    <rect x="-45" y="-35" width="90" height="70" rx="8" fill="#1a2a36" stroke="#354753" stroke-width="1.5"/>
+    <rect x="-38" y="-28" width="76" height="56" rx="4" fill="#101c26"/>
+    
+    <!-- Mail icon -->
+    <g fill="none" stroke="#d4f46c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-20,-10 L0,6 L20,-10"/>
+      <path d="M-20,-10 L-20,15 L20,15 L20,-10"/>
+    </g>
+    
+    <!-- Status indicators -->
+    <g>
+      <circle cx="-25" cy="-20" r="4" fill="#d4f46c">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="25" cy="-20" r="4" fill="#d4f46c">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite" begin="0.3s"/>
+      </circle>
+      <circle cx="-25" cy="20" r="4" fill="#d4f46c" opacity="0.5"/>
+      <circle cx="25" cy="20" r="4" fill="#d4f46c" opacity="0.5"/>
+    </g>
+    
+    <!-- HA label -->
+    <text x="0" y="45" text-anchor="middle" font-family="system-ui" font-size="9" fill="#afbec7" font-weight="500">NODE A</text>
+  </g>
+  
+  <g transform="translate(230, 100)">
+    <ellipse cx="0" cy="0" rx="55" ry="40" fill="url(#proj4glow2)"/>
+    <rect x="-45" y="-35" width="90" height="70" rx="8" fill="#1a2a36" stroke="#354753" stroke-width="1.5"/>
+    <rect x="-38" y="-28" width="76" height="56" rx="4" fill="#101c26"/>
+    
+    <g fill="none" stroke="#d4f46c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-20,-10 L0,6 L20,-10"/>
+      <path d="M-20,-10 L-20,15 L20,15 L20,-10"/>
+    </g>
+    
+    <g>
+      <circle cx="-25" cy="-20" r="4" fill="#d4f46c">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite" begin="0.6s"/>
+      </circle>
+      <circle cx="25" cy="-20" r="4" fill="#d4f46c">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite" begin="0.9s"/>
+      </circle>
+      <circle cx="-25" cy="20" r="4" fill="#d4f46c" opacity="0.5"/>
+      <circle cx="25" cy="20" r="4" fill="#d4f46c" opacity="0.5"/>
+    </g>
+    
+    <text x="0" y="45" text-anchor="middle" font-family="system-ui" font-size="9" fill="#afbec7" font-weight="500">NODE B</text>
+  </g>
+  
+  <!-- Sync connection between nodes -->
+  <g stroke="#d4f46c" stroke-width="2" stroke-dasharray="6 4" opacity="0.6">
+    <path d="M135 100 Q 160 70 185 100 Q 210 130 235 100">
+      <animate attributeName="stroke-dashoffset" values="0;-20" dur="2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M135 100 Q 160 130 185 100 Q 210 70 235 100">
+      <animate attributeName="stroke-dashoffset" values="0;-20" dur="2s" repeatCount="indefinite" begin="0.5s"/>
+    </path>
+  </g>
+  
+  <!-- Arrows on sync lines -->
+  <g fill="#d4f46c" opacity="0.8">
+    <polygon points="160,85 165,95 155,95">
+      <animate attributeName="points" values="160,85 165,95 155,95; 185,85 190,95 180,95; 160,85 165,95 155,95" dur="2s" repeatCount="indefinite"/>
+    </polygon>
+    <polygon points="210,115 215,105 205,105">
+      <animate attributeName="points" values="210,115 215,105 205,105; 185,115 190,105 180,105; 210,115 215,105 205,105" dur="2s" repeatCount="indefinite" begin="0.5s"/>
+    </polygon>
+  </g>
+  
+  <!-- Load balancer on top -->
+  <g transform="translate(160, 30)">
+    <ellipse cx="0" cy="0" rx="35" ry="20" fill="#1a2a36" stroke="#d4f46c" stroke-width="1.5" opacity="0.8"/>
+    <g stroke="#d4f46c" stroke-width="2.5" stroke-linecap="round">
+      <line x1="-15" y1="-8" x2="15" y2="-8">
+        <animate attributeName="opacity" values="0.8;0.3;0.8" dur="1s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-15" y1="0" x2="15" y2="0">
+        <animate attributeName="opacity" values="0.8;0.3;0.8" dur="1s" repeatCount="indefinite" begin="0.2s"/>
+      </line>
+      <line x1="-15" y1="8" x2="15" y2="8">
+        <animate attributeName="opacity" values="0.8;0.3;0.8" dur="1s" repeatCount="indefinite" begin="0.4s"/>
+      </line>
+    </g>
+    <text x="0" y="35" text-anchor="middle" font-family="system-ui" font-size="9" fill="#afbec7" font-weight="500">LOAD BALANCER</text>
+  </g>
+  
+  <!-- Floating particles -->
+  <g fill="#d4f46c" opacity="0.4">
+    <circle cx="50" cy="50" r="1.5">
+      <animate attributeName="cy" values="50;30;50" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.1;0.4" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="270" cy="150" r="2">
+      <animate attributeName="cx" values="270;290;270" dur="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.1;0.4" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

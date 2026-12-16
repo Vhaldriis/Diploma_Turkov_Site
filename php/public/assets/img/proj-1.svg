@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" role="img" aria-label="Проект VDI: виртуальные рабочие станции">
+  <defs>
+    <linearGradient id="proj1bg" x1="0" y1="0" x2="320" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1821"/>
+      <stop offset="50%" stop-color="#142836"/>
+      <stop offset="100%" stop-color="#0a141c"/>
+    </linearGradient>
+    <linearGradient id="proj1accent" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#d4f46c"/>
+      <stop offset="100%" stop-color="#8ecb4a"/>
+    </linearGradient>
+    <radialGradient id="proj1glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d4f46c" stop-opacity="0.15"/>
+      <stop offset="70%" stop-color="#d4f46c" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#d4f46c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#proj1bg)"/>
+  
+  <!-- Central monitor/VDI symbol -->
+  <g transform="translate(160, 100)">
+    <!-- Monitor frame -->
+    <rect x="-70" y="-50" width="140" height="100" rx="8" fill="#101c26" stroke="#354753" stroke-width="2"/>
+    <rect x="-64" y="-44" width="128" height="88" rx="4" fill="#0a141c"/>
+    
+    <!-- Screen content: grid of virtual desktops (3 rows x 4 cols, perfectly aligned) -->
+    <g fill="#d4f46c" opacity="0.8">
+      <!-- Row 1 (top) -->
+      <rect x="-58" y="-38" width="26" height="18" rx="2" opacity="0.9">
+        <animate attributeName="opacity" values="0.9;0.4;0.9" dur="2s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="-28" y="-38" width="26" height="18" rx="2" opacity="0.6">
+        <animate attributeName="opacity" values="0.6;0.9;0.6" dur="2s" repeatCount="indefinite" begin="0.3s"/>
+      </rect>
+      <rect x="2" y="-38" width="26" height="18" rx="2" opacity="0.8">
+        <animate attributeName="opacity" values="0.8;0.3;0.8" dur="2s" repeatCount="indefinite" begin="0.6s"/>
+      </rect>
+      <rect x="32" y="-38" width="26" height="18" rx="2" opacity="0.5">
+        <animate attributeName="opacity" values="0.5;0.9;0.5" dur="2s" repeatCount="indefinite" begin="0.9s"/>
+      </rect>
+      
+      <!-- Row 2 (middle) -->
+      <rect x="-58" y="-16" width="26" height="18" rx="2" opacity="0.7">
+        <animate attributeName="opacity" values="0.7;0.3;0.7" dur="2s" repeatCount="indefinite" begin="0.5s"/>
+      </rect>
+      <rect x="-28" y="-16" width="26" height="18" rx="2" opacity="0.9">
+        <animate attributeName="opacity" values="0.9;0.4;0.9" dur="2s" repeatCount="indefinite" begin="0.8s"/>
+      </rect>
+      <rect x="2" y="-16" width="26" height="18" rx="2" opacity="0.6">
+        <animate attributeName="opacity" values="0.6;0.9;0.6" dur="2s" repeatCount="indefinite" begin="1.1s"/>
+      </rect>
+      <rect x="32" y="-16" width="26" height="18" rx="2" opacity="0.8">
+        <animate attributeName="opacity" values="0.8;0.3;0.8" dur="2s" repeatCount="indefinite" begin="1.4s"/>
+      </rect>
+      
+      <!-- Row 3 (bottom) -->
+      <rect x="-58" y="6" width="26" height="18" rx="2" opacity="0.5">
+        <animate attributeName="opacity" values="0.5;0.9;0.5" dur="2s" repeatCount="indefinite" begin="1s"/>
+      </rect>
+      <rect x="-28" y="6" width="26" height="18" rx="2" opacity="0.7">
+        <animate attributeName="opacity" values="0.7;0.3;0.7" dur="2s" repeatCount="indefinite" begin="1.3s"/>
+      </rect>
+      <rect x="2" y="6" width="26" height="18" rx="2" opacity="0.9">
+        <animate attributeName="opacity" values="0.9;0.4;0.9" dur="2s" repeatCount="indefinite" begin="1.6s"/>
+      </rect>
+      <rect x="32" y="6" width="26" height="18" rx="2" opacity="0.6">
+        <animate attributeName="opacity" values="0.6;0.9;0.6" dur="2s" repeatCount="indefinite" begin="1.9s"/>
+      </rect>
+    </g>
+    
+    <!-- Stand -->
+    <path d="M-12 50 L-12 60 L12 60 L12 50" stroke="#354753" stroke-width="3" fill="none"/>
+    <ellipse cx="0" cy="62" rx="18" ry="3" fill="#1a2a36" stroke="#354753" stroke-width="1.5"/>
+  </g>
+  
+  <!-- Floating connection lines -->
+  <g stroke="url(#proj1accent)" stroke-width="1" opacity="0.3" stroke-dasharray="4 4">
+    <line x1="40" y1="80" x2="100" y2="60">
+      <animate attributeName="stroke-dashoffset" values="0;-8" dur="1.5s" repeatCount="indefinite"/>
+    </line>
+    <line x1="280" y1="120" x2="220" y2="100">
+      <animate attributeName="stroke-dashoffset" values="0;-8" dur="1.5s" repeatCount="indefinite" begin="0.5s"/>
+    </line>
+    <line x1="80" y1="160" x2="130" y2="130">
+      <animate attributeName="stroke-dashoffset" values="0;-8" dur="1.5s" repeatCount="indefinite" begin="1s"/>
+    </line>
+  </g>
+  
+  <!-- Accent particles -->
+  <g fill="#d4f46c" opacity="0.5">
+    <circle cx="60" cy="40" r="2">
+      <animate attributeName="r" values="2;4;2" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;0.1;0.5" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="260" cy="160" r="1.5">
+      <animate attributeName="r" values="1.5;3;1.5" dur="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;0.1;0.5" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
